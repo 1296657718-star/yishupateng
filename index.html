@@ -744,7 +744,7 @@ body{
 .ic-strip b{font-weight:700;color:var(--brand)}
 /* 体系表列宽 */
 .ic-tb{margin-top:9px}
-.ic-tb .tb-hd,.ic-tb .tb-r{grid-template-columns:88px 1fr}
+.ic-tb .tb-hd,.ic-tb .tb-r{grid-template-columns:84px 104px 1fr}
 .ic-tb .tb-c{font-size:8.8px}
 .ic-tb .tb-c.sys{padding-left:9px;font-size:9.5px;font-weight:800;line-height:1.25;color:var(--brand);letter-spacing:-.01em}
 .ic-tb .sys-k{display:block;margin-top:1px;font-size:7.8px;font-weight:600;line-height:1.45;color:#A8A8A8;letter-spacing:0}
@@ -1136,6 +1136,9 @@ body{
 .done .tick{width:52px;height:52px;border-radius:50%;background:var(--brand-soft);margin:0 auto 14px;display:flex;align-items:center;justify-content:center}
 .done h3{font-size:17px;font-weight:600;margin-bottom:6px}
 .done p{font-size:12.5px;color:var(--ink-2);line-height:1.7;margin-bottom:18px}
+.done-qr{margin-top:16px}
+.done-qr img{width:200px;height:200px;display:block;margin:0 auto;border-radius:10px;border:1px solid var(--line)}
+.done-qr-t{margin-top:12px;font-size:12px;color:var(--ink-2);text-align:center}
 .advisor{display:flex;align-items:center;gap:11px;background:#FAFAFA;border-radius:10px;padding:12px;margin-bottom:16px;text-align:left}
 .advisor img{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:none}
 .advisor b{display:block;font-size:13.5px}
@@ -1148,7 +1151,7 @@ body{
 
 
 .dock .btn{width:100%;height:40px;font-size:12.5px;border-radius:8px;padding:0}
-.to-top{position:absolute;right:3px;bottom:228px;z-index:71;width:44px;height:44px;border-radius:50%;box-sizing:border-box;border:0;background:var(--brand);box-shadow:0 4px 14px rgba(206,61,110,.34);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;line-height:1;cursor:pointer;opacity:0;transform:translateY(8px) scale(.92);pointer-events:none;transition:opacity .22s,transform .22s}
+.to-top{position:absolute;right:3px;bottom:272px;z-index:71;width:44px;height:44px;border-radius:50%;box-sizing:border-box;border:0;background:var(--brand);box-shadow:0 4px 14px rgba(206,61,110,.34);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;line-height:1;cursor:pointer;opacity:0;transform:translateY(8px) scale(.92);pointer-events:none;transition:opacity .22s,transform .22s}
 .to-top.on{opacity:1;transform:none;pointer-events:auto}
 .to-top:active{background:var(--brand-2)}
 
@@ -1582,31 +1585,41 @@ body{background:#F6F4F5}
           </div>
           <div class="evid">
           <div class="gate-sub">
-            <div class="gate-sub-t">让GPA低的学生也能上康奈尔</div>
+            <div class="gate-sub-t">让GPA低的学生也能上名校</div>
+            <span class="gate-sub-tag">美国 TOP30</span>
           </div>
-          <div class="vs-card">
-            <div class="vs-grid">
-              <div class="vs-side">
-                <div class="vs-side-h">常规专业</div>
-                <div class="vs-metric"><span>GPA</span><b>3.9+</b></div>
-                <div class="vs-metric"><span>托福</span><b>112+</b></div>
-                <div class="vs-metric"><span>SAT</span><b>1490+</b></div>
-              </div>
-              <div class="vs-mid">VS</div>
-              <div class="vs-side hi">
-                <div class="vs-side-h">艺术 / 设计专业</div>
-                <div class="vs-metric"><span>GPA</span><b>3.7+</b></div>
-                <div class="vs-metric"><span>托福</span><b>109+</b></div>
-                <div class="vs-metric"><span>SAT</span><b>1440+</b></div>
-              </div>
+          <div class="mt-tbl">
+            <div class="mt-hd">
+              <span>院校</span>
+              <span>常规专业</span>
+              <span class="hi">艺术 / 设计专业</span>
             </div>
-            <div class="vs-arrow"><i></i><em></em></div>
-            <div class="vs-concl">
-              <div class="vs-concl-h">结论</div>
-              <div class="vs-concl-t">同样是康奈尔，艺术专业的门槛更低：<b>GPA 低 0.2</b> · <b>托福低 3 分</b> · <b>SAT 低 50 分</b></div>
-              <div class="vs-concl-s">省出来的这一档分数，由作品集补上。</div>
+            <div class="mt-r">
+              <div class="mt-s">康奈尔大学</div>
+              <div class="mt-c"><div class="mt-i"><em>GPA</em><b>3.9+</b></div><div class="mt-i"><em>托福</em><b>112+</b></div><div class="mt-i"><em>SAT</em><b>1490+</b></div></div>
+              <div class="mt-c hi"><div class="mt-i"><em>GPA</em><b>3.7+</b></div><div class="mt-i"><em>托福</em><b>109+</b></div><div class="mt-i"><em>SAT</em><b>1440+</b></div></div>
             </div>
-            <div class="vs-cap">数据来源：官网 / CDS 常见区间 与 斯芬克录取画像。</div>
+            <div class="mt-r">
+              <div class="mt-s">纽约大学</div>
+              <div class="mt-c"><div class="mt-i"><em>GPA</em><b>3.8+</b></div><div class="mt-i"><em>托福</em><b>110+</b></div><div class="mt-i"><em>SAT</em><b>1540+</b></div></div>
+              <div class="mt-c hi"><div class="mt-i"><em>GPA</em><b>3.2+</b></div><div class="mt-i"><em>托福</em><b>100+</b></div><div class="mt-i"><em>SAT</em><b>免交</b></div></div>
+            </div>
+            <div class="mt-r">
+              <div class="mt-s">伊利诺伊香槟</div>
+              <div class="mt-c"><div class="mt-i"><em>GPA</em><b>3.8+</b></div><div class="mt-i"><em>托福</em><b>105+</b></div><div class="mt-i"><em>SAT</em><b>1450+</b></div></div>
+              <div class="mt-c hi"><div class="mt-i"><em>GPA</em><b>3.5+</b></div><div class="mt-i"><em>托福</em><b>95+</b></div><div class="mt-i"><em>SAT</em><b>免交</b></div></div>
+            </div>
+            <div class="mt-r">
+              <div class="mt-s">加州大学</div>
+              <div class="mt-c"><div class="mt-i"><em>GPA</em><b>3.9+</b></div><div class="mt-i"><em>托福</em><b>110+</b></div><div class="mt-i"><em>SAT</em><b>不计入</b></div></div>
+              <div class="mt-c hi"><div class="mt-i"><em>GPA</em><b>3.6+</b></div><div class="mt-i"><em>托福</em><b>100+</b></div><div class="mt-i"><em>SAT</em><b>不计入</b></div></div>
+            </div>
+            <div class="mt-cap">常规专业为官网 / CDS 常见区间，艺术 / 设计专业为斯芬克录取画像；具体标化政策以当年入学要求为准。</div>
+          </div>
+          <div class="vs-concl">
+            <div class="vs-concl-h">结论</div>
+            <div class="vs-concl-t">同样是康奈尔，艺术专业的门槛更低：<b>GPA 低 0.2</b> · <b>托福低 3 分</b> · <b>SAT 低 50 分</b></div>
+            <div class="vs-concl-s">省出来的这一档分数，由作品集补上。</div>
           </div>
           </div>
         </div>
@@ -1633,7 +1646,7 @@ body{background:#F6F4F5}
     <div class="path-sit">孩子有艺术天赋，目标是世界级艺术院校，<b>想直冲顶尖</b></div>
     <div class="path-go">直申罗德岛这类顶尖院校，作品集说了算 ›</div>
     <div class="path-pts"><div class="path-pt"><div class="pstar"><div class="pstar-h">申请核心要素</div><div class="starrow"><div><b>艺术能力</b><i>★★★★★</i></div><div><b>学术成绩</b><i>★★★<em>☆☆</em></i></div><div><b>标化成绩</b><i>★★★<em>☆☆</em></i></div><div><b>社会实践</b><i>★★★<em>☆☆</em></i></div></div></div></div><div class="path-pt"><div class="path-rows"><div><b>申请方向</b><span>罗德岛等全球顶尖<em>独立艺术院校</em></span></div><div><b>作品集权重</b><span><em>绝对决定性材料</em>（一票否决制）</span></div><div><b>录取主导</b><span>艺术学院独立审核与录取</span></div><div><b>学术门槛</b><span>学术要求较灵活，SAT / ACT <em>非硬性要求</em>，作品集是首要标准</span></div><div><b>适合人群</b><span>艺术天赋突出，目标是世界级艺术院校和大师资源</span></div></div></div></div>
-    <div class="reps"><span class="rep-k">代表性案例</span><div class="rep"><span class="rep-h"><b>崔同学</b><span>罗德岛设计学院 · 本科</span></span><span class="rep-s">游戏动画科系 · 动画设计 · BFA电影/动画视频 · 26Fall · 北京海淀</span></div></div>
+    <div class="reps"><span class="rep-k">代表性案例</span><div class="rep"><span class="rep-h"><b>于同学</b><span>罗德岛设计学院 · 平面设计</span></span><span class="rep-s">北京国际学校 · GPA 3.8/4 · AP 2D 4分 · 托福95 · ED 录取</span></div></div>
   </div></div>
         </div>
 
@@ -1646,18 +1659,21 @@ body{background:#F6F4F5}
           <div class="adv-rest">
           <div class="adv-h"><b>课程计分方式</b></div>
           <div class="tb ic-tb">
-            <div class="tb-hd"><span>体系</span><span class="hi">作品产出</span></div>
+            <div class="tb-hd"><span>体系 · 科目</span><span class="hi">学术计分</span><span>作品产出</span></div>
             <div class="tb-r">
-              <span class="tb-c sys">AP<span class="sys-k">2D / 3D / 绘画</span></span>
-              <span class="tb-c key">备考的持续探究和精选作品，就是申请材料</span>
+              <span class="tb-c sys">AP<span class="sys-k">美国 · 英港<br>2D/3D/绘画</span></span>
+              <span class="tb-c key">作品集即考核，无笔试；加权 GPA 可达 5.0</span>
+              <span class="tb-c">备考的持续探究和精选作品，就是申请材料</span>
             </div>
             <div class="tb-r">
-              <span class="tb-c sys">A-Level<span class="sys-k">纯艺 / 平面 / 3D / 摄影</span></span>
-              <span class="tb-c key">个人调研 60% + 命题创作 40%，正是作品集核心项目</span>
+              <span class="tb-c sys">A-Level<span class="sys-k">英国 · 港新<br>纯艺/平面/3D/摄影</span></span>
+              <span class="tb-c key">培生 + 牛津 AQA 认证考点，A*–E 计分</span>
+              <span class="tb-c">个人调研 60% + 命题创作 40%，正是作品集核心项目</span>
             </div>
             <div class="tb-r">
-              <span class="tb-c sys">IB<span class="sys-k">Visual Arts SL/HL</span></span>
-              <span class="tb-c key">比较研究 + 过程档案 + 展览，凑成完整作品集</span>
+              <span class="tb-c sys">IB<span class="sys-k">全球通用<br>Visual Arts SL/HL</span></span>
+              <span class="tb-c key">无笔试，1–7 分直接计入 IB 总分</span>
+              <span class="tb-c">比较研究 + 过程档案 + 展览，凑成完整作品集</span>
             </div>
           </div>
 
@@ -1964,7 +1980,6 @@ body{background:#F6F4F5}
     <div class="sh-sheet" id="shSheet">
       <div class="sh-grp">
         <button type="button" class="sh-opt" id="shWx">发送给微信好友</button>
-        <button type="button" class="sh-opt" id="shImage">生成图片分享</button>
       </div>
       <button type="button" class="sh-cancel" id="shCancel">取消</button>
     </div>
@@ -2580,20 +2595,20 @@ function goCase(id){
   el.classList.add('hit');
 }
 const pathCases = [
-  ['caseDeng','邓同学 · 康奈尔大学 · 时尚设计','GPA 3.85 · 无SAT｜作品集把设计方向变成录取理由'],
-  ['caseFei','费同学 · 康奈尔大学 · 纯艺术','IB 36 · SAT 1440｜纯艺术作品集主导录取'],
-  ['caseFlora','Flora · 卡内基梅隆大学 · 设计','GPA 3.64 · SAT 1470｜作品集补齐设计专业门槛'],
-  ['caseHuang','黄祎含 · 牛津大学 · 纯艺','初中区排 9000 → 牛津｜作品集主导的逆袭']
+  ['casePan','潘同学 · 布朗大学 + 罗德岛设计学院双学位','服装设计方向 · 全A · SAT 1500+ · 藤校夏校 · 国家级艺术竞赛金奖'],
+  ['caseDeng','邓同学 · 康奈尔大学 · 时尚设计','北京一零一中学国际部 · GPA 3.85/4 · 托福109，无SAT'],
+  ['caseFei','费同学 · 康奈尔大学 · 纯艺术','Toronto French School · IB 36/45 · SAT 1440（拼分）'],
+  ['caseFlora','Flora · 卡内基梅隆大学 · 设计','上海中学国际部 · GPA 3.64/4 · 托福109 · SAT1470'],
+  ['caseHuang','黄梓含 · 牛津大学 · 纯艺','斯芬克国际艺术高中 · GPA 4.2/5 · 雅思7.0']
 ];
 /* 路径二代表性案例：与上方「艺术爬藤案例」Tab 一一对应 */
 const talentCases = [
-  ['caseYale','某同学 · 耶鲁大学 · 机械工程','机械工程等非艺术专业，作品集作为补充材料'],
-  ['caseCornellMe','某同学 · 康奈尔大学 · 机械工程','机械工程，作品集作为补充材料'],
-  ['caseStanford','某同学 · 斯坦福大学 · 工程','工程专业，作品集作为补充材料'],
-  ['casePenn','某同学 · 宾夕法尼亚大学 · 设计 / 人类学','设计 / 人类学，作品集作为补充材料']
+  ['caseYale','S同学 · 耶鲁大学 · 人文','GPA 4.0 · 托福116 · SAT 1560 · AP 10门5分 · Scholastic Art 金奖 · John Locke 写作前1%'],
+  ['caseMit','Jonas · 麻省理工学院 · 计算机','GPA 4.0 · 托福110+ · SAT 1500+ · AP 12门5分 · ISEF 二等奖 · Scholastic Art 银奖'],
+  ['caseStanford','梁同学 · 斯坦福大学 · 可持续建筑与工程','GPA 3.99 · 托福118 · SAT 1580 · A Level 5门A* · 物理奥赛银奖 · 爆米花机设计专利 · AIME 全球前5%']
 ];
 const schoolCases = [
-  ['casePan','崔同学 · 罗德岛设计学院 · 本科','游戏动画科系 · 动画设计 · BFA电影/动画视频 · 26Fall · 北京海淀']
+  ['caseYu','于同学 · 罗德岛设计学院 · 平面设计','北京国际学校 · GPA 3.8/4 · AP 2D 4分 · 托福95 · ED 录取']
 ];
 const pathSits = [
   '孩子喜欢艺术，但分数够不上梦校，<b>想弯道超车</b>',
@@ -3061,14 +3076,10 @@ $('#submit').onclick = ()=>{
     $('#formCard').innerHTML = `<div class="done">
       <div class="tick"><svg width="24" height="18" viewBox="0 0 24 18" fill="none"><path d="M2 9.5l6.5 6.5L22 2" stroke="#CE3D6E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <h3>提交成功</h3>
-      <p>路径手册已发送至你的手机<br>建议先按手册里的自测表对一对，和顾问聊起来更高效</p>
-      <div class="advisor">
-        <img src="img_online/c4285e4c.jpg" alt="顾问">
-        <div><b>王老师 · 升学顾问</b><span>8 年艺术留学规划经验</span></div>
-        <span class="on">在线</span>
+      <div class="done-qr">
+        <img src="${document.querySelector('#qrMask img').src}" alt="顾问微信二维码">
+        <div class="done-qr-t">长按识别二维码 · 添加顾问微信</div>
       </div>
-      <button class="btn btn-primary" onclick="toast('正在唤起微信客服（原型示意）')">添加顾问微信，先聊 5 分钟</button>
-      <button class="btn btn-plain" onclick="toast('原型示意：返回继续浏览')">先继续看看页面</button>
     </div>`;
   }, 800);
 };
